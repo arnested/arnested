@@ -1,1 +1,1 @@
-<img src="https://github.com/arnested/arnested/blob/master/greenland.png" alt="Support Greenland" title="Support Greenland">
+<img src="https://raw.githubusercontent.com/arnested/arnested/refs/heads/main/greenland.png" alt="Support Greenland" title="Support Greenland">
